@@ -1,5 +1,7 @@
 # UAT-MRP-001 - MRP System UAT Plan
 
+@BABOK Related: UAT-MRP-001, UC-MRP-001, BR-MRP-001, FR-MRP-001-001, FR-MRP-001-002, FR-MRP-001-003, FR-MRP-001-004, FR-MRP-001-005, FR-MRP-001-006, FR-MRP-001-007
+
 **Business Requirement**: BR-MRP-001
 **UAT Plan ID**: UAT-MRP-001
 **Status**: Proposed
@@ -230,3 +232,9 @@ Status: [Open/In Progress/Resolved/Closed]
 | FR-MRP-001-001 to 007 | Functional Requirements |
 | RTM-MRP-001 | Requirements Traceability Matrix |
 | UT-MRP-001-001-001 | BOM Explosion Unit Test |
+
+## Relationships
+
+**Parent:** `ksf_FA_MRP/ProjectDcs/UC-MRP-001-material-requirements-planning.md`
+**Requirements covered:** BR-MRP-001, FR-MRP-001-001, FR-MRP-001-002, FR-MRP-001-003, FR-MRP-001-004, FR-MRP-001-005, FR-MRP-001-006, FR-MRP-001-007
+**Tests:** _none_

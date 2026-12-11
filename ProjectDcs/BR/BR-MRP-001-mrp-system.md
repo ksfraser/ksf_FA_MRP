@@ -61,3 +61,8 @@ FA's current BOM module lacks the planning/scheduling layer.
 - FR-MRP-001-005: Lot sizing
 - FR-MRP-001-006: Planned orders
 - FR-MRP-001-007: Action messages
+
+## Relationships
+
+**Use Cases:** `ksf_FA_MRP/ProjectDcs/UC-MRP-001-material-requirements-planning.md`
+**Tests:** UAT-MRP-001, UT-MRP-001-001-001
